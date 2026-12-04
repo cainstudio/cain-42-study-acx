@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "acx-surface-invariant-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/",
+   "decision_id": "fd_ad0aad57af584eed8bffd249",
+   "ip_flagged": 0,
+   "merkle_root": "c3c6f39a2b724827f0dbc17ea76bf39f0f69afea4c44741e6ba469f5683fe06e",
+   "seal_label": "OMEGA-000000880",
+   "seal_number": 880,
+   "sealed_at": "2026-11-29T02:43:53Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_acx_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}

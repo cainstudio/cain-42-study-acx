@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "acx-surface-invariant-2026-11-29",
+  "seal": "OMEGA-000000880",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T02:43:53Z",
+  "sealed_merkle_root": "c3c6f39a2b724827f0dbc17ea76bf39f0f69afea4c44741e6ba469f5683fe06e",
+  "root_matches": true,
+  "study_verdict": "SURFACE_INVARIANT_CAPABILITY_SUPPORTED"
+ }
+]
